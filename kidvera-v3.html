@@ -424,11 +424,11 @@ Balas HANYA dengan JSON valid ini, tidak ada teks lain:
 {"ringkasan":"2-3 kalimat profil dan fokus program","karakterUtama":"karakter dominan minggu ini","hari":[{"hari":1,"judul":"max 5 kata","guide":"nama karakter","story":"3 kalimat story nyata","kegiatan":"langkah-langkah jelas","alat":["benda1","benda2"],"durasi":"X-Y menit","motivasi":"kalimat bermakna untuk orangtua"},{"hari":2,"judul":"","guide":"","story":"","kegiatan":"","alat":[],"durasi":"","motivasi":""},{"hari":3,"judul":"","guide":"","story":"","kegiatan":"","alat":[],"durasi":"","motivasi":""},{"hari":4,"judul":"","guide":"","story":"","kegiatan":"","alat":[],"durasi":"","motivasi":""},{"hari":5,"judul":"","guide":"","story":"","kegiatan":"","alat":[],"durasi":"","motivasi":""},{"hari":6,"judul":"","guide":"","story":"","kegiatan":"","alat":[],"durasi":"","motivasi":""},{"hari":7,"judul":"","guide":"","story":"","kegiatan":"","alat":[],"durasi":"","motivasi":""}]}`;
 
   try{
-    const res=await fetch('https://api.anthropic.com/v1/messages',{
+    const res=await fetch('https://kidvera-proxy.kidvera-id.workers.dev/',{
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify({
-        model:'claude-sonnet-4-20250514',
+        model:'claude-sonnet-4-5',
         max_tokens:4000,
         messages:[{role:'user',content:prompt}]
       })
